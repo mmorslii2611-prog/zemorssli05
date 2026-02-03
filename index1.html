@@ -1,68 +1,80 @@
-<!DOCTYPE html><html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <title>To my beloved wife Ikram🫶🤍</title>
+
   <style>
     body {
       margin: 0;
       padding: 0;
-      font-family: 'Arial', sans-serif;
+      font-family: Arial, sans-serif;
       background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
       color: white;
       text-align: center;
       overflow-x: hidden;
     }
+
     .container {
       padding: 50px 20px;
       animation: fadeIn 2s ease-in-out;
     }
+
     @keyframes fadeIn {
       from { opacity: 0; }
       to { opacity: 1; }
     }
+
     h1 {
       font-size: 40px;
       margin-bottom: 10px;
     }
+
     h2 {
       font-size: 26px;
       margin-bottom: 30px;
       color: #9fd3ff;
     }
+
     p {
       font-size: 21px;
       line-height: 2;
       max-width: 750px;
       margin: auto;
       white-space: pre-line;
-      animation: typing 6s steps(40, end);
     }
+
     .rose {
       font-size: 90px;
       margin: 30px 0;
       animation: float 3s ease-in-out infinite;
     }
+
     @keyframes float {
       0% { transform: translateY(0); }
       50% { transform: translateY(-20px); }
       100% { transform: translateY(0); }
     }
+
     .heart {
       font-size: 34px;
       margin-top: 25px;
       animation: pulse 1.5s infinite;
       color: #ff6b81;
     }
+
     @keyframes pulse {
       0% { transform: scale(1); }
       50% { transform: scale(1.3); }
       100% { transform: scale(1); }
     }
+
     footer {
       margin-top: 60px;
       font-size: 17px;
       color: #cce6ff;
     }
+
     .btn {
       margin-top: 40px;
       padding: 12px 28px;
@@ -74,37 +86,50 @@
       cursor: pointer;
       transition: 0.3s;
     }
+
     .btn:hover {
       background: #9fd3ff;
       color: #0f2027;
     }
+
+    @keyframes fall {
+      to { transform: translateY(110vh); opacity: 0; }
+    }
   </style>
 </head>
+
 <body>
   <div class="container">
-    <div class="rose">🌹💙</div><h1>إلى إكرام الغالية</h1>
-<h2>My future wife🫶🥺 </h2>
 
-<p>
+    <div class="rose">🌹💙</div>
 
+    <h1>إلى إكرام الغالية</h1>
+    <h2>My future wife 🫶🥺</h2>
+
+    <p>
 أحبك كثيرًا… حبًا لا يوصف ولا يُقاس بالكلمات.
 
 أنتِ دعائي في صلاتي، وابتسامتي في أيامي، وأجمل قدر أتمناه.
 
 أعدكِ أن أكون لكِ سندًا، وقلبًا صادقًا، وروحًا لا تخذلك أبدًا.
 
-أحبك اليوم، وغدًا، وكل العمر بإذن الله. </p>
+أحبك اليوم، وغدًا، وكل العمر بإذن الله.
+    </p>
 
-<div class="heart">❤️</div>
+    <div class="heart">❤️</div>
 
-<button class="btn" onclick="showLove()">Click here ❤️</button>
+    <button class="btn" onclick="showLove()">Click here ❤️</button>
 
-<footer>
-  Written with all the love in my heart for you🩵💞
-</footer>
+    <footer>
+      Written with all the love in my heart for you 🩵💞
+    </footer>
+
+  </div>
 
   <script>
     function showLove() {
+      document.querySelector('.btn').disabled = true;
+
       const msg = document.createElement('div');
       msg.style.position = 'fixed';
       msg.style.top = '50%';
@@ -133,10 +158,7 @@
 
       setTimeout(() => msg.remove(), 5000);
     }
-  </script>  <style>
-    @keyframes fall {
-      to { transform: translateY(110vh); opacity: 0; }
-    }
-  </style>  </div>
+  </script>
+
 </body>
 </html>
